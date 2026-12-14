@@ -34,38 +34,6 @@
     text-shadow: 0 0 38px rgba(195, 228, 29, 0.16);
 }
 
-.hero-profile {
-    position: absolute;
-    z-index: 3;
-    top: 50%;
-    left: 50%;
-    width: clamp(92px, 10vw, 150px);
-    height: clamp(155px, 17vw, 255px);
-    overflow: hidden;
-    border-radius: 999px;
-    display: grid;
-    place-items: center;
-    transform: translate(-50%, -50%);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    background: radial-gradient(circle at 50% 35%, #272727, #080808 72%);
-    color: #c3e41d;
-    font-family: "Fira Code", monospace;
-    font-size: clamp(20px, 2.8vw, 36px);
-    font-weight: 900;
-    letter-spacing: -0.12em;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7);
-    transition: transform 0.35s ease;
-}
-
-.hero-profile::after {
-    content: "GB";
-    transform: translateX(-0.06em);
-}
-
-.hero-profile:hover {
-    transform: translate(-50%, -50%) scale(1.07);
-}
-
 .hero-tagline {
     position: absolute;
     bottom: 118px;
@@ -606,11 +574,6 @@ body.light-theme .skill-list li {
         font-size: clamp(55px, 13vw, 100px);
     }
 
-    .hero-profile {
-        width: 86px;
-        height: 145px;
-    }
-
     .content-section {
         padding: 100px 24px;
     }
@@ -650,11 +613,6 @@ body.light-theme .skill-list li {
 
     .hero-name-line {
         font-size: clamp(42px, 14vw, 68px);
-    }
-
-    .hero-profile {
-        width: 72px;
-        height: 122px;
     }
 
     .hero-tagline {
