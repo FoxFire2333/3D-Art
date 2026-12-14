@@ -3,72 +3,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>3D Artist | Home</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#000000">
+    <title>Gabriele Bongiovanni | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Antic&family=Fira+Code:wght@700;900&family=Poppins:wght@300;400;700;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/sections.css">
 </head>
 <body>
+    <header class="site-header">
+        <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
 
-    <!-- SFONDO ANIMATO -->
-    <div class="bg-blobs">
-        <div class="blob"></div>
-        <div class="blob" style="top: 50%; left: 70%; background: #3b82f6;"></div>
-    </div>
+        <a class="signature" href="#home" aria-label="Home">GB</a>
 
-    <!-- NAVBAR -->
-    <nav class="navbar">
-        <a class="logo" href="index.html">3D.PRO</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+            <span class="theme-toggle-knob"></span>
+        </button>
 
-        <div class="hamburger" id="hamburger">
-            <span class="ham-line"></span>
-            <span class="ham-line"></span>
-            <span class="ham-line"></span>
-        </div>
+        <nav class="menu-panel" id="menu-panel" aria-label="Main navigation">
+            <a href="#home" class="active">HOME</a>
+            <a href="#projects">PROJECTS</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
 
-        <div class="nav-links" id="nav-links">
-            <a href="index.html" class="active" data-lang="nav_home">Home</a>
-            <a href="portfolio.html" data-lang="nav_portfolio">Portfolio</a>
-            <a href="contact.html" data-lang="nav_contact">Contatti</a>
-        </div>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-name">
+                <span class="hero-name-line" data-blur>GABRIELE</span>
+                <span class="hero-name-line" data-blur>BONGIOVANNI</span>
+            </div>
 
-        <div class="nav-right">
-            <select class="lang-switch" onchange="changeLanguage(this.value)">
-                <option value="it">IT</option>
-                <option value="en">EN</option>
-                <option value="es">ES</option>
-                <option value="fr">FR</option>
-            </select>
-        </div>
-    </nav>
+            <div class="hero-profile" role="img" aria-label="Iniziali GB"></div>
 
-    <!-- MAIN CONTENT -->
-    <main class="page active" id="home">
-
-        <!-- HERO -->
-        <section class="hero">
-            <p style="color: #3b82f6; letter-spacing: 3px; font-size: 0.8rem; margin-bottom: 10px;" data-lang="hero_tag">CREATIVE 3D ARTIST</p>
-            <h1 data-lang="hero_title">Scolpire l'Immaginazione.</h1>
-            <a href="portfolio.html" class="btn" style="margin-top: 30px;" data-lang="btn_explore">Esplora Lavori</a>
+            <a class="scroll-indicator" href="#projects" aria-label="Scroll down">
+                <span></span>
+            </a>
         </section>
 
-        <!-- ABOUT -->
-        <section class="glass-card">
-            <div class="about-img"></div>
-            <div class="about-content">
-                <h2 style="font-size: 2.5rem; margin-bottom: 15px;" data-lang="about_title">Ciao, sono Gabriele Bongiovanni</h2>
-                <p data-lang="about_desc">Appassionato di 3D nel settore del rendering, dell'animazione e della modellazione. Il mio obiettivo è trasformare assets statici in animati e creare assets da utilizzare</p>
-                <p style="margin-top: 15px; color: rgba(255,255,255,0.6);" data-lang="about_spec">Specializzato in: Blender, ZBrush, Substance Painter e Unreal Engine 5.</p>
-                <a href="contact.html" class="btn btn-outline" data-lang="btn_collab">Lavoriamo Insieme</a>
+        <section class="content-section" id="projects">
+            <p class="section-kicker">PROJECTS</p>
+            <h2>Lavori selezionati.</h2>
+            <div class="project-grid">
+                <a class="project-card" href="https://triops-zenubb.cv/" target="_blank" rel="noopener noreferrer">
+                    <img class="project-image project-image-zenubb" src="assets/zenubb-preview.png" alt="Logo ZenUbb" loading="lazy">
+                    <h3>ZenUbb</h3>
+                    <p>Sito web · Full Stack</p>
+                </a>
+                <a class="project-card" href="https://triops-calabriatd.com/" target="_blank" rel="noopener noreferrer">
+                    <img class="project-image project-image-calabria" src="assets/calabria-td-preview.jpeg" alt="Castello sulla costa, immagine di Calabria Tower Defense" loading="lazy">
+                    <h3>Calabria TD</h3>
+                    <p>Sito web · Full Stack</p>
+                </a>
             </div>
         </section>
 
+        <section class="content-section" id="about">
+            <p class="section-kicker">ABOUT</p>
+            <h2>Full Stack Developer &amp; Co-founder.</h2>
+            <div class="profile-grid">
+                <p>Sono Gabriele Bongiovanni, studente dell'ITSOS Marie Curie di Cernusco sul Naviglio e co-founder di Triops Studios.</p>
+                <div>
+                    <p>Sviluppo siti web responsive e applicazioni complete, curando interfacce moderne, JavaScript, game design, architetture backend e integrazioni. Credo in progetti semplici da usare, curati nei dettagli e pensati per crescere nel tempo.</p>
+                    <ul class="skill-list" aria-label="Competenze">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Full Stack</li>
+                        <li>UI/UX</li>
+                        <li>Responsive Design</li>
+                        <li>Game Design</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section contact-section" id="contact">
+            <p class="section-kicker">CONTACT</p>
+            <h2>Hai un'idea? Scrivimi.</h2>
+            <div class="contact-grid">
+                <div>
+                    <p>Per collaborazioni, progetti web o semplicemente per fare due chiacchiere, puoi contattarmi via email oppure lasciarmi un messaggio.</p>
+                    <a href="mailto:gabriele.bongiovanni23@gmail.com">gabriele.bongiovanni23@gmail.com</a>
+                </div>
+                <form class="contact-form" action="mailto:gabriele.bongiovanni23@gmail.com" method="post" enctype="text/plain">
+                    <label>
+                        Nome
+                        <input type="text" name="name" required>
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" name="email" required>
+                    </label>
+                    <label>
+                        Messaggio
+                        <textarea name="message" required></textarea>
+                    </label>
+                    <button type="submit">INVIA MESSAGGIO</button>
+                </form>
+            </div>
+        </section>
     </main>
 
-    <!-- FOOTER -->
-    <footer>&copy; 2026 3D.PRO Portfolio. All rights reserved.</footer>
-    <p class="work-progress" data-lang="work_in_progress">Lavoro in corso</p>
+    <footer class="site-footer">
+        <section class="footer-contact-bar" aria-labelledby="footer-contact-title">
+            <div class="footer-contact-intro">
+                <p class="section-kicker">RESTIAMO IN CONTATTO</p>
+                <h2 id="footer-contact-title">Mi trovi qui.</h2>
+                <a class="footer-email" href="mailto:gabriele.bongiovanni23@gmail.com">
+                    gabriele.bongiovanni23@gmail.com
+                </a>
+                <a class="footer-email" href="mailto:triops.studioss@gmail.com">
+                    triops.studioss@gmail.com <span>Triops Studios</span>
+                </a>
+            </div>
+            <nav class="footer-links" aria-label="Contatti social">
+                <a class="flip-link" href="https://x.com/FoxFire233" target="_blank" rel="noopener noreferrer" data-flip-link>X</a>
+                <a class="flip-link" href="https://www.linkedin.com/in/gabriele-bongiovanni23/" target="_blank" rel="noopener noreferrer" data-flip-link>LinkedIn</a>
+                <a class="flip-link" href="https://github.com/FoxFire2333" target="_blank" rel="noopener noreferrer" data-flip-link>GitHub</a>
+                <a class="flip-link" href="https://www.instagram.com/_gabryb._/" target="_blank" rel="noopener noreferrer" aria-label="Instagram personale" data-flip-link>Instagram</a>
+                <a class="flip-link" href="https://www.instagram.com/triops.studioss/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Triops Studios" data-flip-link>Triops IG</a>
+                <a class="flip-link" href="https://linktr.ee/triops.studioss" target="_blank" rel="noopener noreferrer" data-flip-link>Linktree</a>
+            </nav>
+        </section>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Gabriele Bongiovanni</p>
+            <a href="#home">TORNA SU ↑</a>
+        </div>
+    </footer>
 
     <script src="js/main.js"></script>
 </body>
